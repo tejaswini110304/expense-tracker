@@ -1,0 +1,18 @@
+# AI_NOTES
+
+## AI Usage
+I used ChatGPT to:
+- Understand Spring Boot project structure.
+- Implement REST API endpoints.
+- Fix Maven and Spring Boot errors.
+- Debug and improve the application.
+## What I Verified
+- Tested Add Expense endpoint.
+- Tested View All Expenses.
+- Tested Filter by Category.
+- Tested Total Expenses.
+- Tested Delete Expense.
+- Fixed issues found during testing.
+
+## AI Suggestions Not Used
+- I did not use database integration because the assignment allowed a simple local implementation.
